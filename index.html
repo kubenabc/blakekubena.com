@@ -115,8 +115,6 @@
   .video-poster .play::after{content:"";position:absolute;left:27px;top:22px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent var(--gold-soft)}
   .video-poster:hover .play{background:var(--gold)}
   .video-poster:hover .play::after{border-left-color:#1a1407}
-  .title-tile{display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#1a1a1d,#0e0e10)}
-  .title-tile span{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.05;letter-spacing:.06em;color:var(--gold-soft)}
   .vlabel{font-size:.82rem;color:var(--muted);margin-top:10px;letter-spacing:.04em}
   .vlabel b{color:var(--ink);font-weight:500}
 
@@ -204,7 +202,7 @@
   <div class="wrap">
     <div class="eyebrow">Showreel</div>
     <h2 class="section-title">Acting Reel</h2>
-    <div class="video-frame"><a class="video-poster" href="https://vimeo.com/1257450666" data-vimeo="1257450666" data-title="Blake Kubena acting reel" aria-label="Play video: Blake Kubena acting reel" target="_blank" rel="noopener"><img src="assets/images/video-reel.jpg?v=2" alt="" loading="lazy"><span class="play"></span></a></div>
+    <div class="video-frame"><a class="video-poster" href="https://vimeo.com/1257450666" data-vimeo="1257450666" data-title="Blake Kubena acting reel" aria-label="Play video: Blake Kubena acting reel" target="_blank" rel="noopener"><img src="assets/images/video-reel.jpg?v=3" alt="" loading="lazy"><span class="play"></span></a></div>
   </div>
 </section>
 
@@ -330,7 +328,7 @@
           <div class="vlabel"><b>Bee'ah HQ</b> · corporate film for Zaha Hadid Architects</div>
         </div>
         <div>
-          <a class="video-frame title-tile" href="https://www.imdb.com/title/tt5710996/" target="_blank" rel="noopener"><span>Star Wars<br>Battlefront II</span></a>
+          <div class="video-frame"><a class="video-poster" href="https://www.imdb.com/title/tt5710996/" target="_blank" rel="noopener"><img src="assets/images/battlefront-ii.jpg" alt="Star Wars Battlefront II on IMDb" loading="lazy"></a></div>
           <div class="vlabel"><b>Star Wars Battlefront II</b> · video game, EA · view on IMDb</div>
         </div>
       </div>
@@ -396,7 +394,7 @@
   links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
   // videos: show the preview image until clicked, then load the Vimeo player; one plays at a time
   const stopVideos = () => document.querySelectorAll('.video-frame iframe').forEach(f => f.replaceWith(f.poster));
-  document.querySelectorAll('.video-poster').forEach(a => a.addEventListener('click', e => {
+  document.querySelectorAll('.video-poster[data-vimeo]').forEach(a => a.addEventListener('click', e => {
     e.preventDefault();
     stopVideos();
     const f = document.createElement('iframe');
