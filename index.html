@@ -106,6 +106,17 @@
   .video-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
   .video-frame{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:3px;overflow:hidden;background:#000}
   .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .video-poster{position:absolute;inset:0;display:block}
+  .video-poster img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .video-poster::after{content:"";position:absolute;inset:0;background:rgba(10,10,11,.22);transition:.3s}
+  .video-poster:hover img{transform:scale(1.03)}
+  .video-poster:hover::after{background:rgba(10,10,11,.05)}
+  .video-poster .play{position:absolute;z-index:1;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;border:1px solid var(--gold);background:rgba(10,10,11,.65);transition:.2s}
+  .video-poster .play::after{content:"";position:absolute;left:27px;top:22px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent var(--gold-soft)}
+  .video-poster:hover .play{background:var(--gold)}
+  .video-poster:hover .play::after{border-left-color:#1a1407}
+  .title-tile{display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#1a1a1d,#0e0e10)}
+  .title-tile span{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.05;letter-spacing:.06em;color:var(--gold-soft)}
   .vlabel{font-size:.82rem;color:var(--muted);margin-top:10px;letter-spacing:.04em}
   .vlabel b{color:var(--ink);font-weight:500}
 
@@ -193,7 +204,7 @@
   <div class="wrap">
     <div class="eyebrow">Showreel</div>
     <h2 class="section-title">Acting Reel</h2>
-    <div class="video-frame"><iframe src="https://player.vimeo.com/video/1257450666?dnt=1&amp;title=0&amp;byline=0&amp;portrait=0" title="Blake Kubena acting reel" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" allowfullscreen></iframe></div>
+    <div class="video-frame"><a class="video-poster" href="https://vimeo.com/1257450666" data-vimeo="1257450666" data-title="Blake Kubena acting reel" aria-label="Play video: Blake Kubena acting reel" target="_blank" rel="noopener"><img src="assets/images/video-reel.jpg" alt="" loading="lazy"><span class="play"></span></a></div>
   </div>
 </section>
 
@@ -307,23 +318,20 @@
       </div>
       <div class="video-grid">
         <div>
-          <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/Z06NH1B7YZU" title="Direct Line advert - RoboCop" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="video-frame"><a class="video-poster" href="https://vimeo.com/434003338" data-vimeo="434003338" data-title="Direct Line RoboCop advert" aria-label="Play video: Direct Line RoboCop advert" target="_blank" rel="noopener"><img src="assets/images/video-directline.jpg" alt="" loading="lazy"><span class="play"></span></a></div>
           <div class="vlabel"><b>Direct Line — RoboCop</b> · advert (ADR)</div>
         </div>
         <div>
-          <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/BC_yZ9g6F18" title="MLS Adidas Promo" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="video-frame"><a class="video-poster" href="https://vimeo.com/434003221" data-vimeo="434003221" data-title="MLS adidas promo" aria-label="Play video: MLS adidas promo" target="_blank" rel="noopener"><img src="assets/images/video-mls-adidas.jpg" alt="" loading="lazy"><span class="play"></span></a></div>
           <div class="vlabel"><b>MLS · Adidas Promo</b> · ft. David Villa, Kaká &amp; Yura Movsisyan</div>
         </div>
         <div>
-          <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/C8rq23E8vzs" title="Bee'ah Head Quarters Video" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="video-frame"><a class="video-poster" href="https://vimeo.com/434001840" data-vimeo="434001840" data-title="Bee'ah headquarters film" aria-label="Play video: Bee'ah headquarters film" target="_blank" rel="noopener"><img src="assets/images/video-beeah.jpg" alt="" loading="lazy"><span class="play"></span></a></div>
           <div class="vlabel"><b>Bee'ah HQ</b> · corporate film for Zaha Hadid Architects</div>
         </div>
         <div>
-          <div class="placeholder" style="aspect-ratio:16/9">
-            <div class="ph-icon">★</div>
-            <div><b style="color:var(--ink)">Star Wars: Battlefront II</b> — EA (video game)</div>
-            <a href="https://pro.imdb.com/title/tt5710996/" target="_blank" rel="noopener"><code>view on IMDb</code></a>
-          </div>
+          <a class="video-frame title-tile" href="https://www.imdb.com/title/tt5710996/" target="_blank" rel="noopener"><span>Star Wars<br>Battlefront II</span></a>
+          <div class="vlabel"><b>Star Wars Battlefront II</b> · video game, EA · view on IMDb</div>
         </div>
       </div>
 
@@ -386,9 +394,24 @@
   const toggle = document.getElementById('navToggle'), links = document.getElementById('navLinks');
   toggle.addEventListener('click', () => links.classList.toggle('open'));
   links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  // videos: show the preview image until clicked, then load the Vimeo player; one plays at a time
+  const stopVideos = () => document.querySelectorAll('.video-frame iframe').forEach(f => f.replaceWith(f.poster));
+  document.querySelectorAll('.video-poster').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    stopVideos();
+    const f = document.createElement('iframe');
+    f.src = 'https://player.vimeo.com/video/' + a.dataset.vimeo + '?autoplay=1&dnt=1&title=0&byline=0&portrait=0';
+    f.title = a.dataset.title;
+    f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
+    f.allowFullscreen = true;
+    f.poster = a;
+    a.replaceWith(f);
+    f.focus();
+  }));
   // work tabs
   document.querySelectorAll('.work-nav button').forEach(btn => {
     btn.addEventListener('click', () => {
+      stopVideos();
       document.querySelectorAll('.work-nav button').forEach(b => b.classList.remove('active'));
       document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
       btn.classList.add('active');
