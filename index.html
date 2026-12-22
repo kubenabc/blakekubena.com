@@ -47,7 +47,7 @@
   .hero-bg.has-img{background:
       linear-gradient(90deg,var(--bg) 0%,var(--bg) 36%,rgba(10,10,11,.6) 54%,rgba(10,10,11,.10) 78%),
       linear-gradient(180deg,rgba(10,10,11,.25) 0%,rgba(10,10,11,0) 40%,var(--bg) 100%),
-      url('assets/images/hero.jpg') right top / auto 100% no-repeat,
+      url('assets/images/hero.jpg?v=2') right top / auto 100% no-repeat,
       var(--bg)}
   .hero-inner{position:relative;z-index:2;width:100%;padding-bottom:74px}
   .hero .eyebrow{margin-bottom:16px}
@@ -160,7 +160,7 @@
     .nav-toggle{display:block}
     .about-grid{grid-template-columns:1fr;gap:36px}
     .headshot{position:relative;top:0;max-width:330px;margin:0 auto}
-    .hero-bg.has-img{background:linear-gradient(180deg,rgba(10,10,11,.25) 0%,rgba(10,10,11,.35) 40%,var(--bg) 92%),url('assets/images/hero.jpg') 30% top / cover no-repeat,var(--bg)}
+    .hero-bg.has-img{background:linear-gradient(180deg,rgba(10,10,11,.25) 0%,rgba(10,10,11,.35) 40%,var(--bg) 92%),url('assets/images/hero.jpg?v=2') 30% top / cover no-repeat,var(--bg)}
     .video-grid,.quotes,.still-row{grid-template-columns:1fr}
     .vo-credits li{grid-template-columns:1fr 48px;gap:0 16px}
     .vo-credits li em{grid-column:1;grid-row:1}
@@ -178,7 +178,7 @@
     section.block{padding:64px 0}
     h2.section-title{font-size:2.9rem;margin-bottom:1.5rem}
     .hero{min-height:100svh}
-    .hero-bg.has-img{background:linear-gradient(180deg,rgba(10,10,11,.15) 0%,rgba(10,10,11,.15) 28%,rgba(10,10,11,.8) 52%,var(--bg) 72%),url('assets/images/hero.jpg') 30% top / auto 74% no-repeat,var(--bg)}
+    .hero-bg.has-img{background:linear-gradient(180deg,rgba(10,10,11,.15) 0%,rgba(10,10,11,.15) 28%,rgba(10,10,11,.8) 52%,var(--bg) 72%),url('assets/images/hero.jpg?v=2') 30% top / auto 74% no-repeat,var(--bg)}
     .hero-inner{padding-bottom:44px}
     .hero .eyebrow{font-size:.68rem;letter-spacing:.24em}
     .hero h1{font-size:clamp(4.6rem,25vw,6.6rem)}
@@ -319,28 +319,33 @@
 
     <!-- TELEVISION -->
     <div class="panel" id="tv">
-      <div class="credit-block with-still">
-        <img class="still" src="assets/images/vikings.jpg" alt="Blake Kubena as Prince Askold in Vikings" loading="lazy">
+      <div class="credit-block film-credit">
+        <div class="film-media">
+          <img class="poster" src="assets/images/vikings-poster.jpg" alt="Vikings final season poster" loading="lazy">
+          <img class="frame" src="assets/images/vikings.jpg?v=2" alt="Blake Kubena as Prince Askold in Vikings" loading="lazy">
+        </div>
+        <div class="film-text">
         <div class="credit-head"><h3>Vikings</h3><span class="yr">Season 6</span></div>
         <div class="credit-role">Prince Askold</div>
         <p>Prince Askold in the sixth and final season of History's <em>Vikings</em>, created by Michael Hirst.</p>
         <div class="meta">History · Available worldwide on Prime Video.</div>
+        </div>
       </div>
     </div>
 
     <!-- THEATRE -->
     <div class="panel" id="theatre">
       <div class="credit-block with-still">
-        <img class="still" src="assets/images/hero.jpg" alt="Blake Kubena in Jekyll &amp; Hyde" loading="lazy">
+        <img class="still" src="assets/images/hero.jpg?v=2" alt="Blake Kubena in Jekyll &amp; Hyde" loading="lazy">
         <div class="credit-head"><h3>The Strange Case of Dr. Jekyll &amp; Mr. Hyde</h3></div>
         <div class="credit-role">Title Role — Dr. Jekyll / Mr. Hyde</div>
-        <p>UK touring production with Blackeyed Theatre Company.</p>
+        <p>UK touring production with Blackeyed Theatre Company (2020–22)</p>
       </div>
       <div class="credit-block with-still">
         <img class="still" src="assets/images/valley-of-fear.jpg" alt="Blake Kubena as Jack McMurdo in The Valley of Fear" loading="lazy">
         <div class="credit-head"><h3>Sherlock Holmes and The Valley of Fear</h3></div>
         <div class="credit-role">Jack McMurdo</div>
-        <p>UK tour with Blackeyed Theatre Company.</p>
+        <p>UK touring production with Blackeyed Theatre Company (2022–24)</p>
       </div>
       <div class="credit-block">
         <div class="credit-head"><h3>Selected Stage Roles</h3></div>
