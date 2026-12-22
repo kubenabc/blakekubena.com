@@ -170,6 +170,46 @@
     .credit-block.with-still{padding-left:0;min-height:0}
     .credit-block.with-still .still{position:static;width:100%;height:auto;aspect-ratio:4/3}
   }
+
+  /* PHONES */
+  @media(max-width:600px){
+    .wrap{padding:0 22px}
+    nav.links a{padding:16px 22px}
+    section.block{padding:64px 0}
+    h2.section-title{font-size:2.9rem;margin-bottom:1.5rem}
+    .hero{min-height:100svh}
+    .hero-bg.has-img{background:linear-gradient(180deg,rgba(10,10,11,.15) 0%,rgba(10,10,11,.15) 28%,rgba(10,10,11,.8) 52%,var(--bg) 72%),url('assets/images/hero.jpg') 30% top / auto 74% no-repeat,var(--bg)}
+    .hero-inner{padding-bottom:44px}
+    .hero .eyebrow{font-size:.68rem;letter-spacing:.24em}
+    .hero h1{font-size:clamp(4.6rem,25vw,6.6rem)}
+    .hero .sep{display:block;height:4px;overflow:hidden}
+    .hero .cta-line{display:block;text-align:center}
+    .profile-links{justify-content:space-between;gap:12px;margin-top:22px}
+    .about-grid{gap:28px}
+    .headshot{max-width:none;width:100%}
+    .about p{font-size:1rem;line-height:1.65}
+    .work-nav{display:grid;grid-template-columns:1fr 1fr;margin-bottom:30px}
+    .work-nav button{padding:12px 8px}
+    .credit-head{gap:4px 12px}
+    .credit-head h3{line-height:1.08}
+    .credit-block{gap:10px;margin-bottom:34px}
+    .film-credit{gap:16px;margin-bottom:44px}
+    .film-text>*,.credit-block.with-still>*{margin-bottom:9px}
+    .credit-block.with-still .still{margin-bottom:16px}
+    .credit-block:has(+ .video-grid),.credit-block:has(+ p){margin-bottom:16px}
+    .video-grid{gap:26px}
+    .vlabel b{display:block}
+    .vlabel .sep{display:none}
+    .contact p{text-wrap:balance}
+    .video-poster .play{width:54px;height:54px;margin:-27px 0 0 -27px}
+    .video-poster .play::after{left:21px;top:17px;border-width:10px 0 10px 15px}
+    #vo .cta-line{display:block;text-align:center}
+    .quotes{gap:16px}
+    .quote{padding:20px 20px}
+    .agents{gap:28px;margin-top:28px}
+    .contact .big{font-size:2.9rem}
+    footer{padding:32px 22px;text-wrap:balance}
+  }
 </style>
 </head>
 <body>
@@ -196,7 +236,7 @@
     <div class="eyebrow">Actor &nbsp;·&nbsp; Voice Over Artist</div>
     <h1>BLAKE<br><span class="gold">KUBENA</span></h1>
     <p class="tagline">American actor and voice over artist, based in London.</p>
-    <p class="eyebrow" style="margin-top:22px;color:var(--gold-soft)">Sgt. Powell — <em>Nuremberg</em> &nbsp;·&nbsp; Prince Askold — <em>Vikings</em></p>
+    <p class="eyebrow" style="margin-top:22px;color:var(--gold-soft)">Sgt. Powell — <em>Nuremberg</em><span class="sep"> &nbsp;·&nbsp; </span>Prince Askold — <em>Vikings</em></p>
     <a class="cta-line" style="margin-top:26px" href="#reel">Watch showreel ↓</a>
     <div class="profile-links">
       <a href="http://www.spotlight.com/3494-4506-5976" target="_blank" rel="noopener">Spotlight</a>
@@ -227,7 +267,7 @@
       <div class="about">
         <p><span class="hl">Blake Kubena is an American actor, voice artist and teacher of Shakespeare. Born in Texas, he is based in London.</span></p>
         <p>On screen, Blake plays Sgt. Powell in <em>Nuremberg</em> (2025), James Vanderbilt's World War II drama for Sony Pictures Classics, alongside Russell Crowe, Rami Malek, Michael Shannon, Richard E. Grant, Leo Woodall and John Slattery. The film was an Official Selection at the Toronto, San Sebasti&aacute;n, Zurich and AFI film festivals.</p>
-        <p>He is also known to television audiences as Prince Askold in the sixth and final season of History's <em>Vikings</em>, available worldwide on Prime Video. Other screen work includes Ferris in <em>After Anyuta</em>, from <em>NUDES: The Anthology</em>, which earned him a Best Supporting Actor nomination at the North Europe International Film Festival.</p>
+        <p>He is also known to television audiences as Prince Askold in the sixth and final season of History's <em>Vikings</em>, available worldwide on Prime Video. Other screen work includes Ferris in <em>After Anyuta</em>, from <em>NUDES: The Anthology</em>, which won Best Team Performance at the South Film and Arts Academy Festival and earned him a Best Supporting Actor nomination at the North Europe International Film Festival.</p>
         <p>As a voice artist, Blake's video game credits include the Narrator in <em>Denshattack!</em> (2026), Gale Kessler in <em>Star Citizen</em>, <em>Dying Light: The Beast</em>, Rohan and Milos in <em>The Invincible</em>, Colonel Watts in <em>Phantom: Covert Ops</em>, for which he also did performance capture, and EA's <em>Star Wars Battlefront II</em>. His commercial work includes ADR for Direct Line's <em>RoboCop</em> advert, an adidas promo for Major League Soccer and the Canadian voice of Rexona. He has also narrated multiple audiobooks.</p>
         <p>Blake's stage work has a strong classical focus. He played the title role in Blackeyed Theatre's UK tour of <em>The Strange Case of Dr. Jekyll &amp; Mr. Hyde</em>, and Malcolm and Dromio of Syracuse with The Pop-up Globe in Auckland and Sydney. As an Associate Artist of Heady Conduct, he played Angelo at the Rose Playhouse and Parolles at the Minack Theatre. Other credits include Malcolm for the Factory Theatre Company and Horatio at the Midsummer Scene Festival in Dubrovnik. In the US, he was an Equity company member of the Alabama Shakespeare Festival, playing Antipholus of Syracuse, Cassio and Buckingham, and worked with the Shakespeare Theatre of New Jersey.</p>
         <p>Blake holds an MA with Distinction from the Royal Central School of Speech and Drama and a BFA, <em>summa cum laude</em>, from the University of Cincinnati College-Conservatory of Music. He teaches Shakespeare on the London Theatre Programme at the British American Drama Academy (BADA).</p>
@@ -272,7 +312,7 @@
         <div class="credit-head"><h3>After Anyuta</h3><span class="yr">2018</span></div>
         <div class="credit-role">Ferris</div>
         <p>London, 2019. Anyuta spends the day posing as a life model for both her lover, medical student Steven, and neighbouring artist Ferris. Inspired by Anton Chekhov's short story <em>Anyuta</em> (1886). Chapter One in <em>NUDES: The Anthology</em>.</p>
-        <div class="meta">Nominated — Best Supporting Actor in a Short Film, North Europe International Film Festival (2020) · Created by Clemy Clarke &amp; C.C. Kellogg</div>
+        <div class="meta">Won — Best Team Performance (shared), South Film and Arts Academy Festival (2019)<br>Nominated — Best Supporting Actor in a Short Film, North Europe International Film Festival (2020)<br>Created by Clemy Clarke &amp; C.C. Kellogg</div>
         </div>
       </div>
     </div>
@@ -337,19 +377,19 @@
       <div class="video-grid">
         <div>
           <div class="video-frame"><a class="video-poster" href="https://vimeo.com/434003338" data-vimeo="434003338" data-title="Direct Line RoboCop advert" aria-label="Play video: Direct Line RoboCop advert" target="_blank" rel="noopener"><img src="assets/images/video-directline.jpg?v=2" alt="" loading="lazy"><span class="play"></span></a></div>
-          <div class="vlabel"><b>Direct Line — RoboCop</b> · advert (ADR)</div>
+          <div class="vlabel"><b>Direct Line — RoboCop</b><span class="sep"> · </span>advert (ADR)</div>
         </div>
         <div>
           <div class="video-frame"><a class="video-poster" href="https://vimeo.com/434003221" data-vimeo="434003221" data-title="MLS adidas promo" aria-label="Play video: MLS adidas promo" target="_blank" rel="noopener"><img src="assets/images/video-mls-adidas.jpg?v=2" alt="" loading="lazy"><span class="play"></span></a></div>
-          <div class="vlabel"><b>MLS · Adidas Promo</b> · ft. David Villa, Kaká &amp; Yura Movsisyan</div>
+          <div class="vlabel"><b>MLS · Adidas Promo</b><span class="sep"> · </span>ft. David Villa, Kaká &amp; Yura Movsisyan</div>
         </div>
         <div>
           <div class="video-frame"><a class="video-poster" href="https://vimeo.com/434001840" data-vimeo="434001840" data-title="Bee'ah headquarters film" aria-label="Play video: Bee'ah headquarters film" target="_blank" rel="noopener"><img src="assets/images/video-beeah.jpg?v=2" alt="" loading="lazy"><span class="play"></span></a></div>
-          <div class="vlabel"><b>Bee'ah HQ</b> · corporate film for Zaha Hadid Architects</div>
+          <div class="vlabel"><b>Bee'ah HQ</b><span class="sep"> · </span>corporate film for Zaha Hadid Architects</div>
         </div>
         <div>
           <div class="video-frame"><a class="video-poster" href="https://www.imdb.com/title/tt5710996/" target="_blank" rel="noopener"><img src="assets/images/battlefront-ii.jpg" alt="Star Wars Battlefront II on IMDb" loading="lazy"></a></div>
-          <div class="vlabel"><b>Star Wars Battlefront II</b> · video game, EA · view on IMDb</div>
+          <div class="vlabel"><b>Star Wars Battlefront II</b><span class="sep"> · </span>video game, EA · view on IMDb</div>
         </div>
       </div>
 
