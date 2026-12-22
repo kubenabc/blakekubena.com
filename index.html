@@ -124,6 +124,10 @@
   /* CONTACT */
   .contact{text-align:center}
   .contact .big{font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,6vw,3.6rem);letter-spacing:.02em;margin:6px 0 8px}
+  .agents{display:flex;flex-wrap:wrap;justify-content:center;gap:36px 80px;margin-top:36px}
+  .agents p{margin:10px 0 2px}
+  .agents p span{color:var(--muted)}
+  .contact .agents a.email{font-size:clamp(1rem,5vw,1.3rem)}
   .contact a.email{color:var(--gold);font-size:1.3rem;letter-spacing:.04em;border-bottom:1px solid transparent;transition:.2s}
   .contact a.email:hover{border-color:var(--gold)}
   .socials{display:flex;gap:24px;justify-content:center;margin-top:34px;flex-wrap:wrap}
@@ -353,8 +357,18 @@
     <div class="eyebrow">04 — Booking</div>
     <div class="big">GET IN TOUCH</div>
     <p style="color:var(--muted);max-width:46ch;margin:0 auto 22px">For casting, bookings and voiceover session enquiries.</p>
-    <p style="margin-bottom:4px">Leanne MacCormac<span style="color:var(--muted)"> · Damn Good Talent</span></p>
-    <a class="email" href="mailto:leanne@damngoodtalent.com">leanne@damngoodtalent.com</a>
+    <div class="agents">
+      <div>
+        <div class="eyebrow">Acting</div>
+        <p>Leanne MacCormac<span> · Damn Good Talent</span></p>
+        <a class="email" href="mailto:leanne@damngoodtalent.com">leanne@damngoodtalent.com</a>
+      </div>
+      <div>
+        <div class="eyebrow">Voice Over</div>
+        <p>Georgia White<span> · Damn Good Voices</span></p>
+        <a class="email" href="mailto:casting@damngoodvoices.com">casting@damngoodvoices.com</a>
+      </div>
+    </div>
     <div class="socials">
       <a href="http://www.spotlight.com/3494-4506-5976" target="_blank" rel="noopener">Spotlight</a>
       <a href="https://www.imdb.com/name/nm9386976/" target="_blank" rel="noopener">IMDb</a>
