@@ -92,6 +92,12 @@
   .credit-block.with-still{display:block;position:relative;padding-left:290px;min-height:200px}
   .credit-block.with-still>*{margin-bottom:14px}
   .credit-block.with-still .still{position:absolute;left:0;top:4px;width:262px;height:196px;object-fit:cover;object-position:center 25%;border-radius:3px;border:1px solid var(--line);margin:0}
+  .film-credit{grid-template-columns:440px 1fr;gap:32px;align-items:start;margin-bottom:46px}
+  .film-media{display:flex;gap:12px}
+  .film-media img{min-width:0;object-fit:cover;border-radius:3px;border:1px solid var(--line)}
+  .film-media .poster{flex:.68 1 0;aspect-ratio:.68}
+  .film-media .frame{flex:1.1 1 0;aspect-ratio:1.1}
+  .film-text>*{margin-bottom:14px}
   .still-row{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:8px 0 30px}
   .still-row img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:3px;border:1px solid var(--line)}
   .still-row figcaption{font-size:.82rem;color:var(--muted);margin-top:8px}
@@ -160,6 +166,7 @@
     .vo-credits li em{grid-column:1;grid-row:1}
     .vo-credits li span{grid-column:1;grid-row:2;color:var(--muted);font-size:.9rem}
     .vo-credits li .yr{grid-column:2;grid-row:1;color:var(--gold)}
+    .film-credit{grid-template-columns:1fr;gap:18px}
     .credit-block.with-still{padding-left:0;min-height:0}
     .credit-block.with-still .still{position:static;width:100%;height:auto;aspect-ratio:4/3}
   }
@@ -244,18 +251,29 @@
 
     <!-- FILM -->
     <div class="panel active" id="film">
-      <div class="credit-block with-still">
-        <img class="still" src="assets/images/nuremberg.jpg" alt="Blake Kubena as Sgt. Powell in Nuremberg" loading="lazy">
+      <div class="credit-block film-credit">
+        <div class="film-media">
+          <img class="poster" src="assets/images/nuremberg-poster.jpg" alt="Nuremberg film poster" loading="lazy">
+          <img class="frame" src="assets/images/nuremberg.jpg" alt="Blake Kubena as Sgt. Powell in Nuremberg" loading="lazy" style="object-position:85% center">
+        </div>
+        <div class="film-text">
         <div class="credit-head"><h3>Nuremberg</h3><span class="yr">2025</span></div>
         <div class="credit-role">Sgt. Powell</div>
         <p>An epic World War II thriller based on true events, directed by James Vanderbilt. Starring Russell Crowe, Rami Malek, Leo Woodall, John Slattery, Mark O'Brien, Richard E. Grant and Michael Shannon.</p>
         <div class="meta">Sony Pictures Classics · Official Selection: TIFF, AFI Fest, San Sebastián (SSIFF), Zurich Film Festival</div>
+        </div>
       </div>
-      <div class="credit-block">
+      <div class="credit-block film-credit">
+        <div class="film-media">
+          <img class="poster" src="assets/images/after-anyuta-poster.jpg" alt="After Anyuta film poster" loading="lazy">
+          <img class="frame" src="assets/images/after-anyuta.jpg" alt="Blake Kubena as Ferris in After Anyuta" loading="lazy">
+        </div>
+        <div class="film-text">
         <div class="credit-head"><h3>After Anyuta</h3><span class="yr">2018</span></div>
         <div class="credit-role">Ferris</div>
         <p>London, 2019. Anyuta spends the day posing as a life model for both her lover, medical student Steven, and neighbouring artist Ferris. Inspired by Anton Chekhov's short story <em>Anyuta</em> (1886). Chapter One in <em>NUDES: The Anthology</em>.</p>
         <div class="meta">Nominated — Best Supporting Actor in a Short Film, North Europe International Film Festival (2020) · Created by Clemy Clarke &amp; C.C. Kellogg</div>
+        </div>
       </div>
     </div>
 
