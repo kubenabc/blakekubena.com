@@ -6,7 +6,7 @@
 <title>Blake Kubena — Actor & Voice Over Artist</title>
 <meta name="description" content="Blake Kubena — American actor and voice over artist based in London. Vikings, Nuremberg, stage and voiceover work.">
 
-<!-- Photos live in assets/images/. Showreel and voice demo link out to Spotlight. -->
+<!-- Photos live in assets/images/. The showreel is embedded from Vimeo; voice demos link to Damn Good Voices. -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -98,6 +98,11 @@
   .cta-line{display:inline-block;margin-top:6px;padding:13px 26px;border:1px solid var(--gold);color:var(--gold-soft);border-radius:2px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;transition:.2s}
   .cta-line:hover{background:var(--gold);color:#1a1407}
   .photo-credits{display:block;margin-top:8px;font-size:.7rem;opacity:.7}
+  .vo-credits{list-style:none;max-width:760px;margin-bottom:10px}
+  .vo-credits li{display:grid;grid-template-columns:1.2fr 1fr 48px;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);color:#cfc9bf}
+  .vo-credits em{color:var(--ink);font-weight:400}
+  .vo-credits .yr{color:var(--gold);font-size:.85rem;text-align:right}
+
   .video-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
   .video-frame{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:3px;overflow:hidden;background:#000}
   .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -136,6 +141,10 @@
     .headshot{position:relative;top:0;max-width:330px;margin:0 auto}
     .hero-bg.has-img{background:linear-gradient(180deg,rgba(10,10,11,.25) 0%,rgba(10,10,11,.35) 40%,var(--bg) 92%),url('assets/images/hero.jpg') 30% top / cover no-repeat,var(--bg)}
     .video-grid,.quotes,.still-row{grid-template-columns:1fr}
+    .vo-credits li{grid-template-columns:1fr 48px;gap:0 16px}
+    .vo-credits li em{grid-column:1;grid-row:1}
+    .vo-credits li span{grid-column:1;grid-row:2;color:var(--muted);font-size:.9rem}
+    .vo-credits li .yr{grid-column:2;grid-row:1;color:var(--gold)}
     .credit-block.with-still{padding-left:0;min-height:0}
     .credit-block.with-still .still{position:static;width:100%;height:auto;aspect-ratio:4/3}
   }
@@ -149,6 +158,7 @@
     <a class="brand" href="#top">BLAKE<span>.</span>KUBENA</a>
     <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
     <nav class="links" id="navLinks">
+      <a href="#reel">Reel</a>
       <a href="#about">About</a>
       <a href="#work">Work</a>
       <a href="#press">Press</a>
@@ -165,11 +175,21 @@
     <h1>BLAKE<br><span class="gold">KUBENA</span></h1>
     <p class="tagline">American actor and voice over artist, based in London.</p>
     <p class="eyebrow" style="margin-top:22px;color:var(--gold-soft)">Sgt. Powell — <em>Nuremberg</em> &nbsp;·&nbsp; Prince Askold — <em>Vikings</em></p>
+    <a class="cta-line" style="margin-top:26px" href="#reel">Watch showreel ↓</a>
     <div class="profile-links">
       <a href="http://www.spotlight.com/3494-4506-5976" target="_blank" rel="noopener">Spotlight</a>
       <a href="https://www.imdb.com/name/nm9386976/" target="_blank" rel="noopener">IMDb</a>
       <a href="https://www.backstage.com/u/blake-kubena" target="_blank" rel="noopener">Backstage</a>
     </div>
+  </div>
+</section>
+
+<!-- SHOWREEL -->
+<section class="block" id="reel">
+  <div class="wrap">
+    <div class="eyebrow">Showreel</div>
+    <h2 class="section-title">Acting Reel</h2>
+    <div class="video-frame"><iframe src="https://player.vimeo.com/video/1257450666?dnt=1&amp;title=0&amp;byline=0&amp;portrait=0" title="Blake Kubena acting reel" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" allowfullscreen></iframe></div>
   </div>
 </section>
 
@@ -186,7 +206,7 @@
         <p><span class="hl">Blake Kubena is an American actor, voice artist and teacher of Shakespeare. Born in Texas, he is based in London.</span></p>
         <p>On screen, Blake plays Sgt. Powell in <em>Nuremberg</em> (2025), James Vanderbilt's World War II drama for Sony Pictures Classics, alongside Russell Crowe, Rami Malek, Michael Shannon, Richard E. Grant, Leo Woodall and John Slattery. The film was an Official Selection at the Toronto, San Sebasti&aacute;n, Zurich and AFI film festivals.</p>
         <p>He is also known to television audiences as Prince Askold in the sixth and final season of History's <em>Vikings</em>, available worldwide on Prime Video. Other screen work includes Ferris in <em>After Anyuta</em>, from <em>NUDES: The Anthology</em>, which earned him a Best Supporting Actor nomination at the North Europe International Film Festival.</p>
-        <p>As a voice artist, Blake's credits include EA's <em>Star Wars Battlefront II</em>, ADR for Direct Line's <em>RoboCop</em> commercial, an adidas promo for Major League Soccer, the Canadian voice of Rexona, and a corporate film for Zaha Hadid Architects' Bee'ah headquarters. He also did performance capture for nDreams' VR title <em>Phantom: Covert Ops</em> (2020).</p>
+        <p>As a voice artist, Blake's video game credits include the Narrator in <em>Denshattack!</em> (2026), <em>Dying Light: The Beast</em>, Rohan and Milos in <em>The Invincible</em>, Gale Kessler in <em>Star Citizen</em>, Colonel Watts in <em>Phantom: Covert Ops</em>, for which he also did performance capture, and EA's <em>Star Wars Battlefront II</em>. His commercial work includes ADR for Direct Line's <em>RoboCop</em> advert, an adidas promo for Major League Soccer and the Canadian voice of Rexona. He has also narrated multiple audiobooks.</p>
         <p>Blake's stage work has a strong classical focus. He played the title role in Blackeyed Theatre's UK tour of <em>The Strange Case of Dr. Jekyll &amp; Mr. Hyde</em>, and Malcolm and Dromio of Syracuse with The Pop-up Globe in Auckland and Sydney. As an Associate Artist of Heady Conduct, he played Angelo at the Rose Playhouse and Parolles at the Minack Theatre. Other credits include Malcolm for the Factory Theatre Company and Horatio at the Midsummer Scene Festival in Dubrovnik. In the US, he was an Equity company member of the Alabama Shakespeare Festival, playing Antipholus of Syracuse, Cassio and Buckingham, and worked with the Shakespeare Theatre of New Jersey.</p>
         <p>Blake holds an MA with Distinction from the Royal Central School of Speech and Drama and a BFA, <em>summa cum laude</em>, from the University of Cincinnati College-Conservatory of Music. He teaches Shakespeare on the London Theatre Programme at the British American Drama Academy (BADA).</p>
       </div>
@@ -264,7 +284,17 @@
     <div class="panel" id="vo">
       <div class="credit-block">
         <div class="credit-head"><h3>Selected Voice Credits</h3></div>
-        <p><span class="credit-role">Games</span> — <em>Star Wars Battlefront II</em> (EA) · <em>Phantom: Covert Ops</em> (nDreams, performance capture)</p>
+        <div class="credit-role">Games</div>
+        <ul class="vo-credits">
+          <li><em>Denshattack!</em><span>Narrator</span><span class="yr">2026</span></li>
+          <li><em>Dying Light: The Beast</em><span>Additional Voices</span><span class="yr">2025</span></li>
+          <li><em>The Invincible</em><span>Rohan / Milos</span><span class="yr">2023</span></li>
+          <li><em>Star Citizen</em><span>Gale Kessler</span><span class="yr"></span></li>
+          <li><em>Phantom: Covert Ops</em><span>Colonel Watts (voice &amp; performance capture)</span><span class="yr">2020</span></li>
+          <li><em>Arknights</em><span>Mountain (English version)</span><span class="yr">2019</span></li>
+          <li><em>Another Eden: The Cat Beyond Time and Space</em><span>Ewan (English version)</span><span class="yr">2019</span></li>
+          <li><em>Star Wars Battlefront II</em><span>Voice Talent</span><span class="yr">2017</span></li>
+        </ul>
         <p><span class="credit-role">Commercial</span> — Direct Line <em>RoboCop</em> (ADR) · MLS / adidas promo · Rexona, Unilever (Canadian voice)</p>
         <p><span class="credit-role">Corporate</span> — Bee'ah Headquarters, for Zaha Hadid Architects</p>
       </div>
@@ -294,10 +324,10 @@
       </div>
 
       <div class="credit-block" style="margin-top:40px">
-        <div class="credit-head"><h3>Showreel &amp; Voice Demo</h3></div>
+        <div class="credit-head"><h3>Voice Demos</h3></div>
       </div>
-      <p style="color:#cfc9bf;max-width:60ch;margin-bottom:14px">Blake's film &amp; TV showreel and voiceover demo are available to play on his Spotlight profile.</p>
-      <a class="cta-line" href="https://www.spotlight.com/3494-4506-5976" target="_blank" rel="noopener">Play showreel &amp; voice demo on Spotlight →</a>
+      <p style="color:#cfc9bf;max-width:60ch;margin-bottom:14px">Hear Blake's voice demos on his Damn Good Voices profile.</p>
+      <a class="cta-line" href="https://www.damngoodvoices.com/Talents/Blake-Kubena" target="_blank" rel="noopener">Listen at Damn Good Voices →</a>
     </div>
   </div>
 </section>
