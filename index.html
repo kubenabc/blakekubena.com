@@ -177,9 +177,11 @@
     nav.links a{padding:16px 22px}
     section.block{padding:64px 0}
     h2.section-title{font-size:2.9rem;margin-bottom:1.5rem}
-    .hero{min-height:100svh}
-    .hero-bg.has-img{background:linear-gradient(180deg,rgba(10,10,11,.15) 0%,rgba(10,10,11,.15) 28%,rgba(10,10,11,.8) 52%,var(--bg) 72%),url('assets/images/hero.jpg?v=2') 30% top / auto 74% no-repeat,var(--bg)}
-    .hero-inner{padding-bottom:44px}
+    /* Everything here is measured from the 69px header and the screen width, never the height,
+       so browser toolbars can't slide the text up over the face. */
+    .hero{min-height:0;align-items:flex-start}
+    .hero-bg.has-img{background:linear-gradient(180deg,rgba(10,10,11,.15) calc(69px + 43vw),rgba(10,10,11,.8) calc(69px + 95vw),var(--bg) calc(69px + 138vw)),url('assets/images/hero.jpg?v=2') 30% calc(69px - 17.7vw) / auto 160vw no-repeat,var(--bg)}
+    .hero-inner{padding-top:calc(69px + 65.6vw);padding-bottom:44px}
     .hero .eyebrow{font-size:.68rem;letter-spacing:.24em}
     .hero h1{font-size:clamp(4.6rem,25vw,6.6rem)}
     .hero .sep{display:block;height:4px;overflow:hidden}
