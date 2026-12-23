@@ -183,6 +183,10 @@
     .hero-bg.has-img{background:linear-gradient(180deg,rgba(10,10,11,.15) calc(69px + 43vw),rgba(10,10,11,.8) calc(69px + 95vw),var(--bg) calc(69px + 138vw)),url('assets/images/hero.jpg?v=2') 30% calc(69px - 17.7vw) / auto 160vw no-repeat,var(--bg)}
     .hero-inner{padding-top:calc(69px + 65.6vw);padding-bottom:44px}
     .hero .eyebrow{font-size:.68rem;letter-spacing:.24em}
+    /* Tight enough that the showreel button clears Safari's floating toolbar */
+    .hero .tagline{font-size:4.4vw;max-width:none;margin-top:14px}
+    .hero .tagline+.eyebrow{margin-top:14px!important}
+    .hero .eyebrow+.cta-line{margin-top:18px!important}
     .hero h1{font-size:clamp(4.6rem,25vw,6.6rem)}
     .hero .sep{display:block;height:4px;overflow:hidden}
     .hero .cta-line{display:block;text-align:center}
